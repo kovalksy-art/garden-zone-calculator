@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mini Garden Planner помогает понять, что посадить на пустом участке у дорожки, входа или террасы в Сербии: схема, количество растений и список покупок.">
+  <title>Mini Garden Planner</title>
+  <link rel="stylesheet" href="calculator-style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="logo" href="#">Mini Garden Planner</a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#how-it-works">Как работает</a>
+        <a href="#region">Регион</a>
+        <a href="#calculator">Планировщик</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Красиво, современно, легко в уходе</p>
+          <h1>Не знаете, что посадить на пустом участке?</h1>
+          <p class="hero-text">Выберите место, размер и условия. Планер покажет красивую современную посадку, количество растений, схему по номерам и список покупок для питомника в Сербии.</p>
+          <div class="hero-points" aria-label="Преимущества планировщика">
+            <span>Что сюда посадить?</span>
+            <span>Сколько растений нужно?</span>
+            <span>Как их разместить?</span>
+          </div>
+          <a class="button primary-button" href="#region">Получить план посадки</a>
+        </div>
+        <div class="hero-visual" aria-label="Средиземноморский сад с лавандой, оливой и светлой каменной дорожкой">
+          <img src="assets/hero-mediterranean-garden.png" alt="Светлый средиземноморский сад с лавандой, оливой и терракотовыми кашпо">
+        </div>
+      </div>
+    </section>
+
+    <section class="section steps-section" id="how-it-works" aria-labelledby="steps-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="steps-title">Как работает</h2>
+        </div>
+        <div class="steps">
+          <article class="step">
+            <span>1</span>
+            <h3>Климат региона</h3>
+            <p>Выберите регион Сербии: Ртань, Белград, Нови Сад или Ниш.</p>
+          </article>
+          <article class="step">
+            <span>2</span>
+            <h3>Сценарий зоны</h3>
+            <p>Клумба, вход, дорожка, терраса, кашпо, уголок отдыха или свободная композиция.</p>
+          </article>
+          <article class="step">
+            <span>3</span>
+            <h3>Образ сада</h3>
+            <p>Выберите настроение посадки: живое, графичное, ароматное или спокойное.</p>
+          </article>
+          <article class="step">
+            <span>4</span>
+            <h3>Схема посадки</h3>
+            <p>Добавьте размеры и условия — планер покажет схему, количество растений и список покупок.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section region-section" id="region" aria-labelledby="region-title">
+      <div class="container">
+        <div class="region-picker-panel soft-card">
+          <div class="section-heading">
+            <p class="eyebrow">Регион</p>
+            <h2 id="region-title">Выберите регион Сербии</h2>
+          </div>
+          <div class="region-options" aria-label="Выбор региона в Сербии">
+            <button class="region-option is-selected" type="button" data-city="Планина Ртань" aria-pressed="true">
+              <strong>Планина Ртань</strong>
+              <span>предгорная долина около 250 м</span>
+            </button>
+            <button class="region-option" type="button" data-city="Белград" aria-pressed="false">
+              <strong>Белград</strong>
+              <span>теплее, городской и речной микроклимат</span>
+            </button>
+            <button class="region-option" type="button" data-city="Нови Сад" aria-pressed="false">
+              <strong>Нови Сад</strong>
+              <span>равнина, солнце и ветер</span>
+            </button>
+            <button class="region-option" type="button" data-city="Ниш" aria-pressed="false">
+              <strong>Ниш</strong>
+              <span>юг Сербии, жарче и суше</span>
+            </button>
+          </div>
+          <a class="button primary-button" href="#scenarios">Другие регионы</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section zones-section" id="scenarios" aria-labelledby="zones-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Сценарии</p>
+          <h2 id="zones-title">Выберите свой сценарий</h2>
+          <p class="section-lead">Начните с той зоны, которую хотите оформить.</p>
+        </div>
+        <div class="card-grid zone-grid">
+          <button class="soft-card zone-card scenario-card" type="button" data-zone="flowerbed" aria-pressed="false">
+            <span class="scenario-picture flowerbed-picture" aria-hidden="true">
+              <span class="sun"></span>
+              <span class="wall"></span>
+              <span class="pot one"></span>
+              <span class="pot two"></span>
+              <span class="plant lavender one"></span>
+              <span class="plant lavender two"></span>
+              <span class="plant grass"></span>
+            </span>
+            <span class="card-icon">01</span>
+            <h3>Клумба у дома</h3>
+            <p>Небольшая посадка у фасада, окна или крыльца.</p>
+          </button>
+          <button class="soft-card zone-card scenario-card" type="button" data-zone="entrance" aria-pressed="false">
+            <span class="scenario-picture entrance-picture" aria-hidden="true">
+              <span class="arch"></span>
+              <span class="door"></span>
+              <span class="pot one"></span>
+              <span class="pot two"></span>
+              <span class="plant olive one"></span>
+              <span class="plant olive two"></span>
+            </span>
+            <span class="card-icon">02</span>
+            <h3>Входная группа</h3>
+            <p>Аккуратная композиция для первого впечатления.</p>
+          </button>
+          <button class="soft-card zone-card scenario-card" type="button" data-zone="path" aria-pressed="false">
+            <span class="scenario-picture path-picture" aria-hidden="true">
+              <span class="path-line"></span>
+              <span class="stone one"></span>
+              <span class="stone two"></span>
+              <span class="stone three"></span>
+              <span class="plant lavender one"></span>
+              <span class="plant lavender two"></span>
+              <span class="plant grass"></span>
+            </span>
+            <span class="card-icon">03</span>
+            <h3>Посадки вдоль дорожки</h3>
+            <p>Ритмичная линия растений рядом с проходом.</p>
+          </button>
+          <button class="soft-card zone-card scenario-card" type="button" data-zone="terrace" aria-pressed="false">
+            <span class="scenario-picture terrace-picture" aria-hidden="true">
+              <span class="pergola"></span>
+              <span class="chair"></span>
+              <span class="table"></span>
+              <span class="pot one"></span>
+              <span class="plant olive one"></span>
+              <span class="plant grass"></span>
+            </span>
+            <span class="card-icon">04</span>
+            <h3>Зона вокруг террасы</h3>
+            <p>Мягкое озеленение рядом с местом отдыха.</p>
+          </button>
+          <button class="soft-card zone-card scenario-card" type="button" data-zone="containers" aria-pressed="false">
+            <span class="scenario-picture containers-picture" aria-hidden="true">
+              <span class="pot tall one"></span>
+              <span class="pot wide"></span>
+              <span class="pot small"></span>
+              <span class="plant olive one"></span>
+              <span class="plant lavender one"></span>
+              <span class="plant trailing"></span>
+            </span>
+            <span class="card-icon">05</span>
+            <h3>Оформление кашпо</h3>
+            <p>Композиция из растений в горшках для входа, террасы или балкона.</p>
+          </button>
+          <button class="soft-card zone-card scenario-card" type="button" data-zone="rest-corner" aria-pressed="false">
+            <span class="scenario-picture rest-picture" aria-hidden="true">
+              <span class="bench"></span>
+              <span class="wind-chime"></span>
+              <span class="plant grass one"></span>
+              <span class="plant grass two"></span>
+              <span class="plant lavender one"></span>
+            </span>
+            <span class="card-icon">06</span>
+            <h3>Уголок отдыха</h3>
+            <p>Спокойная посадка для уютной атмосферы.</p>
+          </button>
+          <button class="soft-card zone-card scenario-card" type="button" data-zone="free" aria-pressed="false">
+            <span class="scenario-picture free-picture" aria-hidden="true">
+              <span class="courtyard"></span>
+              <span class="pot one"></span>
+              <span class="pot two"></span>
+              <span class="plant olive one"></span>
+              <span class="plant lavender one"></span>
+              <span class="plant grass"></span>
+            </span>
+            <span class="card-icon">07</span>
+            <h3>Декоративная композиция в саду</h3>
+            <p>Свободная композиция с разными высотами растений.</p>
+          </button>
+        </div>
+        <div class="style-panel soft-card" id="garden-style">
+          <div>
+            <p class="eyebrow">Образ</p>
+            <h3>Какой вид сада ближе?</h3>
+          </div>
+          <div class="style-choice" aria-label="Выбор визуального образа">
+            <button class="style-option is-selected" type="button" data-style="natural" aria-pressed="true">
+              <span class="style-preview style-preview-natural" aria-hidden="true">
+                <span class="preview-plant tall"></span>
+                <span class="preview-plant soft one"></span>
+                <span class="preview-plant soft two"></span>
+                <span class="preview-plant low"></span>
+              </span>
+              <strong>Живой и пышный</strong>
+              <span>Разные высоты, мягкие пятна, много движения и цветения.</span>
+            </button>
+            <button class="style-option" type="button" data-style="modern" aria-pressed="false">
+              <span class="style-preview style-preview-modern" aria-hidden="true">
+                <span class="preview-line"></span>
+                <span class="preview-plant ball one"></span>
+                <span class="preview-plant grass-line"></span>
+                <span class="preview-plant ball two"></span>
+              </span>
+              <strong>Ритмичный и аккуратный</strong>
+              <span>Повторы, ясные линии, компактные объемы и аккуратный край.</span>
+            </button>
+            <button class="style-option" type="button" data-style="mediterranean" aria-pressed="false">
+              <span class="style-preview style-preview-mediterranean" aria-hidden="true">
+                <span class="preview-gravel"></span>
+                <span class="preview-plant lavender-mini one"></span>
+                <span class="preview-plant herb"></span>
+                <span class="preview-plant lavender-mini two"></span>
+              </span>
+              <strong>Ароматный и солнечный</strong>
+              <span>Лаванда, шалфей, злаки, светлый гравий и сухолюбивые растения.</span>
+            </button>
+            <button class="style-option" type="button" data-style="minimal" aria-pressed="false">
+              <span class="style-preview style-preview-minimal" aria-hidden="true">
+                <span class="preview-plant calm one"></span>
+                <span class="preview-plant calm two"></span>
+                <span class="preview-plant calm three"></span>
+              </span>
+              <strong>Легкий и спокойный</strong>
+              <span>Меньше видов, больше воздуха, крупные спокойные группы.</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section calculator-section" id="calculator" aria-labelledby="calculator-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Планировщик</p>
+          <h2 id="calculator-title">Настройте план посадки</h2>
+        </div>
+
+        <div class="calculator-layout">
+          <form class="calculator-form soft-card" id="garden-form">
+            <input type="hidden" id="country" name="country" value="Сербия">
+            <input type="hidden" id="city" name="city" value="Планина Ртань">
+            <input type="hidden" id="style" name="style" value="natural">
+            <input type="hidden" id="zone-type" name="zoneType" value="flowerbed">
+            <div class="selected-context">
+              <p class="selected-context-title">Ваш выбор</p>
+              <div>
+                <span>Регион</span>
+                <strong id="selected-region">Планина Ртань</strong>
+              </div>
+              <div>
+                <span>Зона</span>
+                <strong id="selected-zone">клумба</strong>
+              </div>
+              <div>
+                <span>Образ</span>
+                <strong id="selected-style">живой и пышный</strong>
+              </div>
+            </div>
+            <div class="form-columns">
+              <div class="form-row">
+                <label for="length">Длина зоны в метрах</label>
+                <input type="number" id="length" name="length" min="0.1" step="0.1" value="4" required>
+              </div>
+              <div class="form-row">
+                <label for="width">Ширина зоны в метрах</label>
+                <input type="number" id="width" name="width" min="0.1" step="0.1" value="2" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <span class="field-label">Освещение</span>
+              <input type="hidden" id="light" name="light" value="sun">
+              <div class="icon-choice" aria-label="Выбор освещения">
+                <button class="choice-option is-selected" type="button" data-target="light" data-value="sun" aria-pressed="true">
+                  <span class="choice-icon sun-icon" aria-hidden="true"></span>
+                  <strong>Солнце</strong>
+                </button>
+                <button class="choice-option" type="button" data-target="light" data-value="partial" aria-pressed="false">
+                  <span class="choice-icon partial-icon" aria-hidden="true"></span>
+                  <strong>Полутень</strong>
+                </button>
+                <button class="choice-option" type="button" data-target="light" data-value="shade" aria-pressed="false">
+                  <span class="choice-icon shade-icon" aria-hidden="true"></span>
+                  <strong>Тень</strong>
+                </button>
+              </div>
+            </div>
+            <div class="form-row">
+              <span class="field-label">Сколько ухода хочется?</span>
+              <input type="hidden" id="maintenance" name="maintenance" value="low">
+              <div class="icon-choice" aria-label="Выбор уровня ухода">
+                <button class="choice-option is-selected" type="button" data-target="maintenance" data-value="low" aria-pressed="true">
+                  <span class="choice-icon care-low-icon" aria-hidden="true"></span>
+                  <strong>Минимум ухода</strong>
+                  <span class="choice-note">Устойчивые растения и мульча</span>
+                </button>
+                <button class="choice-option" type="button" data-target="maintenance" data-value="medium" aria-pressed="false">
+                  <span class="choice-icon care-medium-icon" aria-hidden="true"></span>
+                  <strong>Сезонный уход</strong>
+                  <span class="choice-note">Больше цветения и обрезки</span>
+                </button>
+              </div>
+            </div>
+            <div class="form-row">
+              <span class="field-label">Бюджет и эффект</span>
+              <input type="hidden" id="budget" name="budget" value="standard">
+              <div class="icon-choice" aria-label="Выбор бюджета">
+                <button class="choice-option" type="button" data-target="budget" data-value="economy" aria-pressed="false">
+                  <span class="choice-icon budget-economy-icon" aria-hidden="true"></span>
+                  <strong>Постепенно</strong>
+                  <span class="choice-note">Молодые растения, эффект со временем</span>
+                </button>
+                <button class="choice-option is-selected" type="button" data-target="budget" data-value="standard" aria-pressed="true">
+                  <span class="choice-icon budget-standard-icon" aria-hidden="true"></span>
+                  <strong>В первый сезон</strong>
+                  <span class="choice-note">Заметный объем без крупных затрат</span>
+                </button>
+                <button class="choice-option" type="button" data-target="budget" data-value="premium" aria-pressed="false">
+                  <span class="choice-icon budget-premium-icon" aria-hidden="true"></span>
+                  <strong>Готовый вид</strong>
+                  <span class="choice-note">Крупнее растения и выразительный край</span>
+                </button>
+              </div>
+            </div>
+            <button class="button primary-button" type="submit">Показать план посадки</button>
+          </form>
+
+          <aside class="result-panel" aria-live="polite">
+            <div id="waiting-result" class="waiting-result" aria-hidden="true">
+              <div class="wind-bell" aria-hidden="true">
+                <span class="bell-rope"></span>
+                <span class="bell-top"></span>
+                <span class="bell-body"></span>
+                <span class="bell-clapper"></span>
+                <span class="bell-paper"></span>
+              </div>
+            </div>
+            <div id="result" class="result-content soft-card hidden">
+              <h3>План посадки</h3>
+              <div class="composition-preview" id="composition-preview" aria-label="Визуальная идея зоны посадки">
+                <div class="reference-frame">
+                  <img id="concept-image" src="assets/concept-entrance-serbia.png" alt="Визуальная концепция садовой зоны">
+                  <div class="reference-labels" id="reference-labels" aria-label="Подписи к визуальному референсу"></div>
+                </div>
+                <div class="preview-caption">
+                  <strong id="preview-title">Картинка-идея</strong>
+                  <span id="preview-plants"></span>
+                </div>
+              </div>
+              <div class="plant-map-block">
+                <h4>Схема посадки по номерам</h4>
+                <div class="plant-map" id="plant-map" aria-label="Схема посадки с номерами растений и легендой"></div>
+              </div>
+              <div class="result-grid">
+                <div>
+                  <span>Площадь</span>
+                  <strong id="result-area"></strong>
+                </div>
+                <div>
+                  <span>Локация</span>
+                  <strong id="result-location"></strong>
+                </div>
+                <div>
+                  <span>Климат региона</span>
+                  <strong id="result-climate"></strong>
+                </div>
+              </div>
+              <div class="result-block microclimate-block">
+                <h4>Климатическая адаптация</h4>
+                <p id="microclimate-note"></p>
+              </div>
+              <div class="plant-counts">
+                <p><strong id="accent-count"></strong> акцентных растений</p>
+                <p><strong id="middle-count"></strong> средних растений</p>
+                <p><strong id="low-count"></strong> низких растений</p>
+              </div>
+              <div class="result-block">
+                <h4>Растения в этой схеме</h4>
+                <p id="recommended-plants"></p>
+              </div>
+              <div class="result-block">
+                <h4>Идея композиции</h4>
+                <p id="composition-idea"></p>
+              </div>
+              <div class="result-block">
+                <h4>Список покупок</h4>
+                <div class="plant-shopping-list" id="plant-shopping-list"></div>
+                <ul id="shopping-list"></ul>
+                <button class="button secondary-button print-action" id="print-list" type="button">Распечатать список / PDF</button>
+              </div>
+              <button class="button secondary-button" id="save-zone" type="button">Сохранить зону</button>
+            </div>
+          </aside>
+        </div>
+
+        <div class="saved-zones soft-card">
+          <div class="saved-header">
+            <div>
+              <p class="eyebrow">Сохранение зон</p>
+              <h3>Сохраненные зоны</h3>
+            </div>
+            <div class="totals">
+              <span>Общая площадь: <strong id="total-area">0 м²</strong></span>
+              <span>Всего растений: <strong id="total-plants">0</strong></span>
+            </div>
+          </div>
+          <div id="zones-list" class="zones-list">
+            <p class="empty-list">Пока нет сохраненных зон.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <strong>Mini Garden Planner</strong>
+      <span>Учебный проект для курса Codex</span>
+      <span>Made for planning small garden zones</span>
+    </div>
+  </footer>
+
+  <script src="calculator-script.js"></script>
+</body>
+</html>

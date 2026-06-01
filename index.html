@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Garden Zone Calculator - ИИ-инструмент для планирования садовых и ландшафтных зон: площадь, растения, бюджет и гармоничная композиция для участка.">
+  <title>Garden Zone Calculator - ИИ-планирование садовых зон</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='none' stroke='%231f2b24' stroke-width='3'/%3E%3Cpath d='M32 14v36M14 32h36' stroke='%231f2b24' stroke-width='2'/%3E%3Cpath d='M39 38c8-2 10-9 8-17-8 1-14 6-15 14 1 2 3 3 7 3Z' fill='none' stroke='%231f2b24' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css?v=final">
+</head>
+<body>
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Garden Zone Calculator">
+        <span>Garden Zone Calculator</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" data-nav-toggle>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="main-nav" aria-label="Основная навигация" data-nav>
+        <a href="#about">О проекте</a>
+        <a href="#how">Метод</a>
+        <a href="#zones">Направления</a>
+        <a href="#serbia">Сербия</a>
+        <a class="nav-pill" href="#prototype">Прототип</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-content reveal">
+        <p class="eyebrow">ИИ-инструмент планирования сада</p>
+        <h1 id="hero-title">Спланируйте красивую зону посадки за 5 минут</h1>
+        <p class="hero-lead">ИИ-инструмент для предварительного планирования садовых и ландшафтных зон: от идеи цветника до списка растений и примерного бюджета.</p>
+        <div class="hero-actions">
+          <a class="button primary-button" href="calculator.html">Открыть прототип</a>
+          <a class="button ghost-button" href="calculator.html">Посмотреть текущий калькулятор</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section intro-strip" aria-label="Ключевые возможности">
+      <div class="container intro-grid">
+        <div class="intro-item reveal">
+          <span>01</span>
+          <strong>Анализ участка</strong>
+          <p>Площадь, освещенность и сценарий зоны собираются в короткий предпроектный бриф.</p>
+        </div>
+        <div class="intro-item reveal">
+          <span>02</span>
+          <strong>Концепция посадки</strong>
+          <p>Композиция строится по ярусам, ритму, фактурам и сезонному впечатлению.</p>
+        </div>
+        <div class="intro-item reveal">
+          <span>03</span>
+          <strong>Оценка бюджета</strong>
+          <p>Предварительный бюджет помогает понять масштаб проекта до покупки растений.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="container split-layout">
+        <div class="section-copy reveal">
+          <p class="eyebrow">О проекте</p>
+          <h2 id="about-title">Цифровое бюро для частных садов и камерных ландшафтов</h2>
+          <p>Людям сложно заранее понять, сколько растений нужно купить, как сочетать высоты и фактуры, какие виды подойдут климату и во сколько обойдется посадка растений.</p>
+          <p>Garden Zone Calculator автоматизирует предварительное планирование цветников и садовых зон: превращает размеры, стиль и условия участка в понятную структуру будущей композиции.</p>
+        </div>
+        <div class="image-panel reveal">
+          <img src="assets/concept-flowerbed-garden.png" alt="Премиальный цветник с многолетниками и мягкой садовой композицией">
+        </div>
+      </div>
+    </section>
+
+    <section class="section how-section" id="how" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Метод</p>
+          <h2 id="how-title">Три шага до спокойной, выверенной композиции</h2>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card reveal">
+            <span class="step-number" aria-hidden="true">📏</span>
+            <h3>Измерьте участок</h3>
+            <p>Задайте длину, ширину и примерную форму зоны, которую хотите оформить.</p>
+          </article>
+          <article class="step-card reveal">
+            <span class="step-number" aria-hidden="true">🌿</span>
+            <h3>Выберите стиль и климат</h3>
+            <p>Опишите настроение сада, освещенность, регион и желаемый уровень ухода.</p>
+          </article>
+          <article class="step-card reveal">
+            <span class="step-number" aria-hidden="true">✨</span>
+            <h3>Получите рекомендации</h3>
+            <p>Сервис предложит растения, количество, бюджет и схему гармоничной композиции.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section zones-section" id="zones" aria-labelledby="zones-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Направления</p>
+          <h2 id="zones-title">Садовые зоны как проектные сцены</h2>
+        </div>
+        <div class="zone-grid">
+          <article class="zone-card reveal">
+            <img src="assets/concept-flowerbed-garden.png" alt="Цветник с многолетниками">
+            <h3>Цветник</h3>
+          </article>
+          <article class="zone-card reveal">
+            <img src="assets/concept-entrance-garden.png" alt="Входная группа с растениями">
+            <h3>Входная группа</h3>
+          </article>
+          <article class="zone-card reveal">
+            <img src="assets/concept-path-garden.png" alt="Посадки вдоль садовой дорожки">
+            <h3>Зона вдоль дорожки</h3>
+          </article>
+          <article class="zone-card reveal">
+            <img src="assets/concept-terrace-garden.png" alt="Озеленение рядом с террасой">
+            <h3>Терраса</h3>
+          </article>
+          <article class="zone-card reveal">
+            <img src="assets/concept-rest-corner-garden.png" alt="Спокойная зона отдыха в саду">
+            <h3>Зона отдыха</h3>
+          </article>
+          <article class="zone-card reveal">
+            <img src="assets/concept-containers-serbia.png" alt="Дизайн кашпо для террасы, входной зоны или сада">
+            <h3>Дизайн кашпо</h3>
+          </article>
+          <article class="zone-card reveal">
+            <img src="assets/concept-free-composition-garden.png" alt="Свободная садовая композиция">
+            <h3>Свободная композиция</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section roadmap-section" id="prototype" aria-labelledby="roadmap-title">
+      <div class="container roadmap-layout">
+        <div class="section-copy reveal">
+          <p class="eyebrow">Прототип и план развития</p>
+          <h2 id="roadmap-title">От учебного прототипа к премиальному ИИ-сервису</h2>
+          <p>Первый этап уже показывает основу продукта: сценарии зон, климатические параметры, расчет площади и примерный список растений. Следующий шаг - усилить сервис ИИ-логикой и локальными данными.</p>
+          <a class="button light-button" href="calculator.html">Открыть текущий калькулятор</a>
+        </div>
+        <div class="feature-list">
+          <div class="feature-row reveal">
+            <span>ИИ</span>
+            <strong>ИИ-подбор растений</strong>
+          </div>
+          <div class="feature-row reveal">
+            <span>КЛ</span>
+            <strong>Адаптация под климат региона</strong>
+          </div>
+          <div class="feature-row reveal">
+            <span>€</span>
+            <strong>Расчет бюджета</strong>
+          </div>
+          <div class="feature-row reveal">
+            <span>ПТ</span>
+            <strong>Подбор питомников</strong>
+          </div>
+          <div class="feature-row reveal">
+            <span>3D</span>
+            <strong>Визуализация композиций</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section serbia-section" id="serbia" aria-labelledby="serbia-title">
+      <div class="container serbia-layout">
+        <div class="serbia-visual reveal">
+          <img src="assets/concept-terrace-serbia.png" alt="Садовая терраса с растениями, адаптированными для Сербии">
+        </div>
+        <div class="section-copy reveal">
+          <p class="eyebrow">Фокус на Сербии</p>
+          <h2 id="serbia-title">Локальная версия для климата и рынка Сербии</h2>
+          <p>Проект может развиваться как сервис с учетом местных питомников, сезонных цен и доступности растений в конкретном регионе.</p>
+          <div class="serbia-points">
+            <span>Цены на растения</span>
+            <span>Наличие в питомниках</span>
+            <span>Рекомендации для местного климата</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section final-cta" aria-labelledby="cta-title">
+      <div class="container cta-content reveal">
+        <p class="eyebrow">Garden Zone Calculator</p>
+        <h2 id="cta-title">Сервис находится в разработке</h2>
+        <p>Этот проект создается как инструмент для частных садов, глэмпингов и небольших ландшафтных проектов.</p>
+        <button class="button primary-button" type="button" data-follow-button>Следить за развитием проекта</button>
+        <p class="cta-note" role="status" aria-live="polite" data-follow-note></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <strong>Garden Zone Calculator</strong>
+      <span>ИИ-планирование садовых зон</span>
+      <a href="calculator.html">Текущий калькулятор</a>
+    </div>
+  </footer>
+
+  <script src="script.js?v=final"></script>
+</body>
+</html>
